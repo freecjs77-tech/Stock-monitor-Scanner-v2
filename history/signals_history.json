@@ -1,97 +1,97 @@
 {
   "MU": {
-    "prev_signal": "HOLD",
-    "prev_date": "2026-11-30",
+    "prev_signal": "WATCH",
+    "prev_date": "2026-12-01",
     "buy_streak": 0,
     "buy_confirmed": false
   },
   "GOOGL": {
-    "prev_signal": "HOLD",
-    "prev_date": "2026-11-30",
-    "buy_streak": 0,
+    "prev_signal": "2nd_BUY",
+    "prev_date": "2026-12-01",
+    "buy_streak": 1,
     "buy_confirmed": false
   },
   "AMZN": {
-    "prev_signal": "WATCH",
-    "prev_date": "2026-11-30",
+    "prev_signal": "HOLD",
+    "prev_date": "2026-12-01",
     "buy_streak": 0,
     "buy_confirmed": false
   },
   "SPY": {
     "prev_signal": "WATCH",
-    "prev_date": "2026-11-30",
+    "prev_date": "2026-12-01",
     "buy_streak": 0,
     "buy_confirmed": false
   },
   "QQQ": {
-    "prev_signal": "WATCH",
-    "prev_date": "2026-11-30",
-    "buy_streak": 0,
+    "prev_signal": "2nd_BUY",
+    "prev_date": "2026-12-01",
+    "buy_streak": 1,
     "buy_confirmed": false
   },
   "TLT": {
     "prev_signal": "3rd_BUY",
-    "prev_date": "2026-11-30",
-    "buy_streak": 99,
+    "prev_date": "2026-12-01",
+    "buy_streak": 100,
     "buy_confirmed": true
   },
   "TSLA": {
     "prev_signal": "3rd_BUY",
-    "prev_date": "2026-11-30",
-    "buy_streak": 2,
+    "prev_date": "2026-12-01",
+    "buy_streak": 3,
     "buy_confirmed": true
   },
   "SOXL": {
-    "prev_signal": "WATCH",
-    "prev_date": "2026-11-30",
+    "prev_signal": "HOLD",
+    "prev_date": "2026-12-01",
     "buy_streak": 0,
     "buy_confirmed": false
   },
   "GLD": {
     "prev_signal": "1st_BUY",
-    "prev_date": "2026-11-30",
-    "buy_streak": 20,
+    "prev_date": "2026-12-01",
+    "buy_streak": 21,
     "buy_confirmed": true
   },
   "SLV": {
     "prev_signal": "1st_BUY",
-    "prev_date": "2026-11-30",
-    "buy_streak": 14,
+    "prev_date": "2026-12-01",
+    "buy_streak": 15,
     "buy_confirmed": true
   },
   "NVDA": {
     "prev_signal": "HOLD",
-    "prev_date": "2026-11-30",
+    "prev_date": "2026-12-01",
     "buy_streak": 0,
     "buy_confirmed": false
   },
   "CRCL": {
     "prev_signal": "HOLD",
-    "prev_date": "2026-11-30",
+    "prev_date": "2026-12-01",
     "buy_streak": 0,
     "buy_confirmed": false
   },
   "XOM": {
     "prev_signal": "HOLD",
-    "prev_date": "2026-11-30",
+    "prev_date": "2026-12-01",
     "buy_streak": 0,
     "buy_confirmed": false
   },
   "SCHD": {
     "prev_signal": "2nd_BUY",
-    "prev_date": "2026-11-30",
-    "buy_streak": 2,
+    "prev_date": "2026-12-01",
+    "buy_streak": 3,
     "buy_confirmed": true
   },
   "AAPL": {
     "prev_signal": "3rd_BUY",
-    "prev_date": "2026-11-30",
-    "buy_streak": 2,
+    "prev_date": "2026-12-01",
+    "buy_streak": 3,
     "buy_confirmed": true
   },
   "JEPI": {
     "prev_signal": "HOLD",
-    "prev_date": "2026-11-30",
+    "prev_date": "2026-12-01",
     "buy_streak": 0,
     "buy_confirmed": false
   }
